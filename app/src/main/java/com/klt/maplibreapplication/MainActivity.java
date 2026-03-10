@@ -57,7 +57,9 @@ public class MainActivity extends AppCompatActivity implements OnMapReadyCallbac
 
     @Override
     public void onMapReady(@NonNull MapLibreMap map) {
+
         this.maplibreMap = map;
+
         map.setStyle(new Style.Builder().fromUri("https://api.maptiler.com/maps/topo-v4/style.json?key=b3VWYh5jFZQwfkTrNIJN"), style -> {
             enableLocationComponent(style);
 

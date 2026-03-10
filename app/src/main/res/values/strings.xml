@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">MapLibreApplication</string>
+    <string name="app_name2">MBTILES</string>
 </resources>
